@@ -1,2 +1,2 @@
 # project-solution-analyst
-Result test case Solution Design untuk PT XYZ
+Result test case Solution Design Mobile Pinjam untuk PT XYZ
